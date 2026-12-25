@@ -1,5 +1,24 @@
 [
  {
+  "titolo": "Samsung Galaxy Z Fold8, 256GB, Graphite [Versione Italiana]",
+  "categoria": "Tech",
+  "negozio": "Amazon",
+  "link": "https://www.amazon.it/dp/B0H293NT46",
+  "perche": "",
+  "prezzo": "1.749,00",
+  "prezzo_prima": "2.099,00",
+  "etichetta_prima": "prezzo consigliato",
+  "foto_url": "https://m.media-amazon.com/images/I/61ZSxPXzUOL._AC_SL1500_.jpg",
+  "rilevato": "2026-12-25T18:30",
+  "coupon": "",
+  "scadenza": "",
+  "immagine": "",
+  "data": "2026-12-25",
+  "segnalata": "2026-12-25T18:30",
+  "esempio": false,
+  "id": "samsung-galaxy-z-fold8-256gb-graphite-versione-i"
+ },
+ {
   "titolo": "SONOFF Basic DIN Rail (BASIC-ZB1GSP) Interruttore Smart Zigbee Guida DIN, Controller Domotica Zigbee 3.0, 32A per Quadro Elettrico, Compatibile Home Assistant Alexa SmartThings",
   "categoria": "Casa",
   "negozio": "Amazon",
