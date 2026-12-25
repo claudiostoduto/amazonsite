@@ -1,0 +1,58 @@
+[
+ {
+  "id": "satispay",
+  "servizio": "Satispay",
+  "categoria": "Pagamenti",
+  "codice": "CLAUDIOSTOD",
+  "link": "https://web.satispay.com/promocode/20f5921b-ee53-4054-b450-c30ec4b5313a",
+  "bonus_tu": "5 €",
+  "bonus_io": "da 5 €, varia nel tempo",
+  "condizioni": "Apri il link, inserisci il tuo numero di telefono per associare il codice e completa l'iscrizione. L'importo può cambiare: vale quello indicato da Satispay quando ti iscrivi. Controlla nell'app le condizioni per riceverlo.",
+  "verificato": "2026-12-25",
+  "scadenza": "",
+  "immagine": "logo-satispay.jpg",
+  "esempio": false
+ },
+ {
+  "id": "octopus-energy",
+  "servizio": "Octopus Energy",
+  "categoria": "Energia",
+  "codice": "",
+  "link": "https://octopusenergy.it/octo-friends/irritable-fish-358",
+  "bonus_tu": "30 €",
+  "bonus_io": "30 €",
+  "condizioni": "Sconto in bolletta per chi passa a Octopus Energy e attiva la fornitura partendo da questo link.",
+  "verificato": "2026-12-25",
+  "scadenza": "",
+  "immagine": "logo-octopus.png",
+  "esempio": false
+ },
+ {
+  "id": "aruba-fibra",
+  "servizio": "Aruba Fibra",
+  "categoria": "Internet",
+  "codice": "P1A-I3DXY",
+  "link": "https://fibra.aruba.it/",
+  "bonus_tu": "15 €",
+  "bonus_io": "15 €",
+  "condizioni": "Inserisci il codice durante l'acquisto di una connessione Aruba Fibra: lo sconto si applica al totale dell'ordine. Non si somma ad altre promozioni con codice sconto e non vale sugli importi dei prodotti con voucher connettività statale.",
+  "verificato": "2026-12-25",
+  "scadenza": "",
+  "immagine": "logo-aruba-fibra.png",
+  "esempio": false
+ },
+ {
+  "id": "switcho",
+  "servizio": "Switcho",
+  "categoria": "Energia",
+  "codice": "",
+  "link": "https://swi.tc/ref/claudio_ytf",
+  "bonus_tu": "10 €",
+  "bonus_io": "10 €",
+  "condizioni": "Buono Regalo Amazon.it per chi si registra da questo link e completa il primo cambio di luce, gas o internet casa con Switcho. Il buono arriva via email entro 60 giorni. Restrizioni applicate: amazon.it/gc-legal.",
+  "verificato": "2026-12-25",
+  "scadenza": "2026-12-31",
+  "immagine": "logo-switcho.jpg",
+  "esempio": false
+ }
+]

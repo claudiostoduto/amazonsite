@@ -30,6 +30,7 @@ button,input,select{font:inherit;color:inherit}
 .copia{min-height:46px;padding:6px 14px;background:none;border:2px dashed var(--ink);border-radius:4px;cursor:pointer;display:inline-flex;flex-wrap:wrap;gap:0 12px;align-items:center}.copia span{font-weight:800;overflow-wrap:anywhere}.copia small{font-size:14px;text-decoration:underline}
 .tagliandi{display:grid;gap:22px}.tagliando{display:grid;grid-template-columns:280px 1fr;background:var(--piano);border:2px solid var(--ink);border-radius:6px;overflow:hidden}
 .bonus{position:relative;background:var(--rosso);color:#fff;padding:44px 20px 24px;display:grid;gap:6px;align-content:center;border-right:3px dashed var(--carta)}.bonus strong{font:800 38px/1 var(--titoli)}
+.marchio{display:flex;gap:14px;align-items:center}.logo{width:64px;height:64px;flex:none;border-radius:14px;object-fit:contain;background:#fff;border:1px solid var(--linea)}
 .azioni{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .dettaglio{display:grid;gap:20px;max-width:none}.dettaglio .offerta{display:grid;grid-template-columns:1fr 1.3fr}.dettaglio .figura,.dettaglio .figura img{height:100%;min-height:240px}.dettaglio h1{font-size:clamp(30px,4vw,44px)}.dettaglio .vai{align-self:flex-start;margin-top:6px}
 .prosa>*{max-width:66ch}.prosa h2{margin:30px 0 8px}.prosa h2:first-child{margin-top:0}
