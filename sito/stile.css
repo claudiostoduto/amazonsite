@@ -35,3 +35,5 @@ button,input,select{font:inherit;color:inherit}
 .prosa>*{max-width:66ch}.prosa h2{margin:30px 0 8px}.prosa h2:first-child{margin-top:0}
 footer{background:#1b1712;color:#f8f1e2;padding-block:36px;display:grid;gap:12px;border-top:1px solid var(--linea)}footer p{max-width:75ch}footer a{color:var(--giallo)}footer nav{display:flex;flex-wrap:wrap;gap:0 22px}footer nav a{display:flex;align-items:center;min-height:44px}
 @media(max-width:760px){.eroe,.tagliando,.dettaglio .offerta{grid-template-columns:minmax(0,1fr)}.disegno{max-height:220px}.eroe>div{padding-bottom:0}.bonus{border-right:0;border-bottom:3px dashed var(--carta)}.campo{flex:1 1 140px}.categorie{width:100%}.testa nav{gap:0 16px}}
+.sconto{background:var(--rosso);color:#fff;padding:1px 7px;border-radius:3px}
+.griglia .testo h2{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
