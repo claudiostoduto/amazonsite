@@ -1,0 +1,36 @@
+[
+ {
+  "titolo": "SONOFF SNZB-02D Mini sensore di temperatura e umidità ZigBee, termometro igrometro per interni, display LCD, compatibile con Alexa/Google Home",
+  "categoria": "Tech",
+  "negozio": "Amazon",
+  "link": "https://www.amazon.it/dp/B0BYZP8NK2",
+  "perche": "",
+  "prezzo": "12,92",
+  "prezzo_prima": "16,30",
+  "etichetta_prima": "prezzo consigliato",
+  "foto_url": "https://m.media-amazon.com/images/I/51nWfZEze6L._SL1500_.jpg",
+  "rilevato": "2026-12-25T01:22",
+  "coupon": "",
+  "scadenza": "",
+  "immagine": "",
+  "data": "2026-12-25",
+  "segnalata": "2026-12-25T01:22",
+  "esempio": false,
+  "id": "sonoff-snzb-02d-mini-sensore-di-temperatura-e-um"
+ },
+ {
+  "titolo": "Citizen Promaster NY0040",
+  "categoria": "Orologi",
+  "negozio": "Amazon",
+  "link": "https://www.amazon.it/dp/B0006FL72E",
+  "perche": "Semplice, veloce e pratico",
+  "prezzo": "",
+  "rilevato": "",
+  "coupon": "",
+  "scadenza": "",
+  "immagine": "8e51abdf8e52.jpg",
+  "data": "2026-12-25",
+  "esempio": false,
+  "id": "citizen-promaster-ny0040"
+ }
+]
