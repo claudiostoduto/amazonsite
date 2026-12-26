@@ -1,5 +1,24 @@
 [
  {
+  "titolo": "Amazon Kindle (ultimo modello), Schermo da 6\", 16 GB, Viola Ube",
+  "categoria": "Tech",
+  "negozio": "Amazon",
+  "link": "https://www.amazon.it/dp/B0G4SHPH5K",
+  "perche": "Ma vi ricordate quando i Kindle costavano 60euro...?",
+  "prezzo": "139,99",
+  "prezzo_prima": "174,99",
+  "etichetta_prima": "prezzo consigliato",
+  "foto_url": "https://m.media-amazon.com/images/I/71q+cIUnIJL._AC_SL1500_.jpg",
+  "rilevato": "2026-12-26T19:39",
+  "coupon": "",
+  "scadenza": "",
+  "immagine": "",
+  "data": "2026-12-26",
+  "segnalata": "2026-12-26T19:40",
+  "esempio": false,
+  "id": "amazon-kindle-ultimo-modello-schermo-da-6-16-gb"
+ },
+ {
   "titolo": "Bose auricolari cablati con cancellazione del rumore: auricolari in-ear, connessione USB-C, custodia inclusa, telecomando e microfono in linea, Nero",
   "categoria": "Tech",
   "negozio": "Amazon",
