@@ -1,5 +1,24 @@
 [
  {
+  "titolo": "Kindle+",
+  "categoria": "Tech",
+  "negozio": "link.amazon",
+  "link": "https://link.amazon/A02DeUYQP",
+  "perche": "Approfittate della promozione a 0,99 euro per tre mesi. Kindle+ è il nuovo nome di Kindle Unlimited 😊",
+  "prezzo": "",
+  "prezzo_prima": "",
+  "etichetta_prima": "",
+  "foto_url": "",
+  "rilevato": "",
+  "coupon": "",
+  "scadenza": "",
+  "immagine": "",
+  "data": "2026-12-31",
+  "segnalata": "2026-12-31T13:00",
+  "esempio": false,
+  "id": "kindle"
+ },
+ {
   "titolo": "Collezione Rolex",
   "categoria": "Orologi",
   "negozio": "Amazon",
