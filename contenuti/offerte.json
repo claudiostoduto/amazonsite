@@ -1,5 +1,24 @@
 [
  {
+  "titolo": "Collezione Rolex",
+  "categoria": "Orologi",
+  "negozio": "Amazon",
+  "link": "https://www.amazon.it/dp/B0H5TQDY2B",
+  "perche": "",
+  "prezzo": "28,40",
+  "prezzo_prima": "29,90",
+  "etichetta_prima": "prezzo consigliato",
+  "foto_url": "https://m.media-amazon.com/images/I/71OtgtK87CL._SL1464_.jpg",
+  "rilevato": "2026-12-31T12:00",
+  "coupon": "",
+  "scadenza": "",
+  "immagine": "",
+  "data": "2026-12-31",
+  "segnalata": "2026-12-31T12:00",
+  "esempio": false,
+  "id": "collezione-rolex"
+ },
+ {
   "titolo": "CACOE Cover Compatibile con iPad A16 11a / 10a Generazione 11 Pollici",
   "categoria": "Tech",
   "negozio": "Amazon",
