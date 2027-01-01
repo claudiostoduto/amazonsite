@@ -38,3 +38,6 @@ footer{background:#1b1712;color:#f8f1e2;padding-block:36px;display:grid;gap:12px
 @media(max-width:760px){.eroe,.tagliando,.dettaglio .offerta{grid-template-columns:minmax(0,1fr)}.disegno{max-height:220px}.eroe>div{padding-bottom:0}.bonus{border-right:0;border-bottom:3px dashed var(--carta)}.campo{flex:1 1 140px}.categorie{width:100%}.testa nav{gap:0 16px}}
 .sconto{background:var(--rosso);color:#fff;padding:1px 7px;border-radius:3px}
 .griglia .testo h2{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+.pagine{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin-top:36px}.pagine button{min-width:44px;min-height:44px;padding:0 12px;border:2px solid var(--ink);background:none;border-radius:4px;font-weight:600;cursor:pointer}.pagine button[aria-current]{background:var(--ink);color:var(--carta)}.pagine button:disabled{opacity:.35;cursor:default}
+.filtri{scroll-margin-top:16px}
+@media(max-width:760px){.pagine{gap:6px}.pagine::after{content:"";flex-basis:100%;order:1}.pagine .passo{flex:1 1 40%;order:2}}
